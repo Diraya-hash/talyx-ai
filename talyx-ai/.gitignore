@@ -1,0 +1,11 @@
+node_modules/cd Downloads\talyx-ai\talyx-ai
+.next/
+out/
+build/
+.env
+.env.local
+.env.*.local
+.DS_Store
+*.log
+.vscode/
+.idea/
